@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  /* Prevent html2canvas from crashing on modern color functions */
+  border-color: rgba(0, 0, 0, 0.1);
+}
+/* 
+.card-container-wrapper {
+  width: 100%;
+  max-width: 360px;
+  aspect-ratio: 638 / 1011;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .card-container-wrapper {
+    max-width: 420px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-container-wrapper {
+    max-width: 500px;
+  }
+} */
